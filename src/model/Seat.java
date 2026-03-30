@@ -52,4 +52,16 @@ public class Seat {
     public SeatType getType() {
         return type;
     }
+
+    public SeatStatus getStatus() {
+        return status;
+    }
+
+    public String getRow() {
+        return row;
+    }
+
+    public String getNumber() {
+        return Integer.toString(number);
+    }
 }

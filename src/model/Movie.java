@@ -19,6 +19,15 @@ public class Movie {
         this.rating = rating;
     }
 
-    public UUID getId() { return id; }
-    public String getTitle() { return title; }
+    public UUID getId() {
+        return id;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getGenre() {
+        return genre;
+    }
 }

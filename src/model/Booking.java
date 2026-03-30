@@ -44,4 +44,12 @@ public class Booking {
     public List<UUID> getSeatIds() {
         return seatIds;
     }
+
+    public Object getUserId() {
+        return userId;
+    }
+
+    public void setStatus(BookingStatus bookingStatus) {
+        this.status = bookingStatus;
+    }
 }

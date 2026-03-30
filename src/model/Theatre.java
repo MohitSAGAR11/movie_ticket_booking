@@ -15,6 +15,19 @@ public class Theatre {
         this.cityId = cityId;
     }
 
-    public UUID getId() { return id; }
-    public UUID getCityId() { return cityId; }
+    public UUID getId() {
+        return id;
+    }
+
+    public UUID getCityId() {
+        return cityId;
+    }
+
+    public String getCity() {
+        return cityId.toString();
+    }
+
+    public String getName() {
+        return name;
+    }
 }
